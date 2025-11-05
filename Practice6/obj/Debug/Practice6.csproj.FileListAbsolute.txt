@@ -1,0 +1,7 @@
+D:\Jouch\Web Development\Practice\practice 6\Practice6\Practice6\bin\Debug\Practice6.exe.config
+D:\Jouch\Web Development\Practice\practice 6\Practice6\Practice6\bin\Debug\Practice6.exe
+D:\Jouch\Web Development\Practice\practice 6\Practice6\Practice6\bin\Debug\Practice6.pdb
+D:\Jouch\Web Development\Practice\practice 6\Practice6\Practice6\obj\Debug\Practice6.csproj.AssemblyReference.cache
+D:\Jouch\Web Development\Practice\practice 6\Practice6\Practice6\obj\Debug\Practice6.csproj.CoreCompileInputs.cache
+D:\Jouch\Web Development\Practice\practice 6\Practice6\Practice6\obj\Debug\Practice6.exe
+D:\Jouch\Web Development\Practice\practice 6\Practice6\Practice6\obj\Debug\Practice6.pdb
